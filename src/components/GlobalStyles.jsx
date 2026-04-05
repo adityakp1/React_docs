@@ -259,7 +259,7 @@ const GlobalStyles = () => {
       .main { margin-left: 0; }
       .content { padding: 24px 18px 60px; }
       .doc-title { font-size: 28px; }
-      .overlay { position: fixed; inset: 0; background: rgba(0,0,0,0.5); z-index: 90; display: block !important; }
+      .overlay { position: fixed; inset: 0; background: rgba(0,0,0,0.5); z-index: 90; }
     }
 
     .hl-row { background: rgba(249,115,22,0.05) !important; }
